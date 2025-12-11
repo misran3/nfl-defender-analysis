@@ -4,6 +4,8 @@
 
 Analysis of NFL defensive coverage patterns and defender convergence behavior using Next Gen Stats tracking data. This project examines spatial positioning of defensive players relative to ball location across different coverage schemes, play outcomes, and pass distances.
 
+Dataset Source: [NFL Big Data Bowl 2026 - Analytics on Kaggle](https://www.kaggle.com/competitions/nfl-big-data-bowl-2026-analytics)
+
 ## Usage
 
 1. Install dependencies:
